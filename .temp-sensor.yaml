@@ -1,0 +1,9 @@
+# AMDSG08 temp-sensor configuration
+# Override with flags (--port, --baudrate, etc.) or env vars (TEMPSENSOR_DEVICE_PORT, etc.)
+
+device:
+  port: /dev/tty.usbserial-2210       # Serial port (Linux: /dev/ttyUSB0, macOS: /dev/tty.usbserial-*)
+  baudrate: 115200            # 1200, 2400, 4800, 9600, 19200, 38400, 57600, 115200
+  parity: none              # none, even, odd
+  address: 1                # MODBUS slave address (1-247)
+  timeout: 1s               # Response timeout
